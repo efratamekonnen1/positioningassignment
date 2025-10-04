@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unique Positioning</title>
+  <style>
+    body {
+      background-color: #f0f0f0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .frame {
+      position: relative;
+      width: 350px;
+      height: 350px;
+      background: linear-gradient(135deg, #ffcccc, #ccffcc);
+      border-radius: 20px;
+      box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+      overflow: hidden;
+    }
+
+    .word {
+      position: absolute;
+      padding: 8px 12px;
+      color: white;
+      font-weight: bold;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .top-left {
+      top: 10px;
+      left: 10px;
+      background-color: #ff6f61;
+    }
+
+    .top-right {
+      top: 10px;
+      right: 10px;
+      background-color: #6b5b95;
+    }
+
+    .bottom-left {
+      bottom: 10px;
+      left: 10px;
+      background-color: #88b04b;
+    }
+
+    .bottom-right {
+      bottom: 10px;
+      right: 10px;
+      background-color: #f7cac9;
+      color: black;
+    }
+
+    .center {
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: #92a8d1;
+    }
+  </style>
+</head>
+<body>
+
+<div class="frame">
+  <div class="word top-left">TL</div>
+  <div class="word top-right">TR</div>
+  <div class="word bottom-left">BL</div>
+  <div class="word bottom-right">BR</div>
+  <div class="word center">CENTER</div>
+</div>
+
+</body>
+</html>
